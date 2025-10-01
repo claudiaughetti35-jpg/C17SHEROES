@@ -1,0 +1,301 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* HEADER */
+header .descuento {
+  background-color: #1cd1b0;
+  padding: 10px;
+  font-size: 15px;
+}
+
+header h1 {
+  background-color: #00669f;
+  padding: 28px;
+  font-size: 40px;
+  font-weight: 400;
+  color: #fff;
+  box-shadow: 5px 5px 10px 1px rgba(0, 0, 0, 0.4);
+}
+
+header nav {
+  background-color: #003f66;
+  padding: 0.5rem 2rem;
+  text-align: right;
+}
+
+header nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 0;
+}
+
+/* FORMULARIO */
+.formulario {
+  background-color: #00669f;
+  color: white;
+  padding: 2.5rem;
+  margin: 2rem auto;
+  border-radius: 1rem;
+  max-width: 900px;
+  text-align: center;
+}
+
+.formulario h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.formulario p {
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+/* GRID */
+.formulario form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* dos columnas */
+  gap: 2rem;
+}
+
+.columna {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Inputs */
+form label {
+  text-align: left;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+input,
+select,
+textarea {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 0.4rem;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Fieldsets */
+fieldset {
+  border: none;
+  text-align: left;
+  margin-top: 1rem;
+}
+
+fieldset legend {
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+fieldset label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Botón */
+.boton {
+  grid-column: 1 / 3; /* ocupa las dos columnas */
+  text-align: center;
+  margin-top: 2rem;
+}
+
+button {
+  background-color: #1cd1b0;
+  border: none;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+}
+
+button:hover {
+  background-color: #17a589;
+}
+
+/* FOOTER */
+footer {
+  background-color: #00669f;
+  color: #fff;
+  padding: 16px 32px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .formulario form {
+    grid-template-columns: 1fr; /* en móviles se apila */
+  }
+
+  .boton {
+    grid-column: 1;
+  }
+}
+/* CONTENEDOR DE TARJETAS */
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap; /* si la pantalla es chica, las tarjetas bajan */
+  padding: 40px 20px;
+}
+
+/* CADA TARJETA */
+.tarjeta {
+  width: 300px;
+  background-color: #f3f3f3;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.cabezatarjeta {
+  position: relative;
+  height: 180px;
+}
+
+/* Fondo de cabecera */
+.img-fondo,
+.img-fondocolor {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Avatar redondo superpuesto */
+.img-foto,
+.img-fotochica {
+  position: absolute;
+  left: 50%;
+  bottom: -50px; /* mitad afuera para que “pise” el cuerpo */
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Corazón arriba a la izquierda */
+.img-corazon {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 22px;
+  height: 22px;
+}
+
+.cuerpo-tarjeta {
+  padding: 70px 16px 20px; /* 70px para dejar lugar al avatar */
+  text-align: center;
+}
+
+.cuerpo-tarjeta h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.cuerpo-tarjeta p {
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.35;
+  min-height: 96px; /* para igualar alturas de tarjetas */
+}
+
+.cuerpo-tarjeta a {
+  background: #00669f;
+  color: #fff;
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.cuerpo-tarjeta a:hover {
+  background: #004b73;
+}
+
+/* Tablet: 2 tarjetas por fila */
+@media (max-width: 1024px) {
+  .tarjeta {
+    width: 45%; /* aprox la mitad */
+  }
+}
+
+/* Celular: 1 tarjeta por fila */
+@media (max-width: 600px) {
+  .tarjetas {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tarjeta {
+    width: 90%;
+  }
+}
+/* Botón "+" para añadir personaje */
+.tarjeta-boton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.btn-add {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #00669f;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.btn-add:hover {
+  background-color: #004b73;
+}

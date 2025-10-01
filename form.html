@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Añadir Superhéroe</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="descuento">20% de descuento en todos los productos!</div>
+      <h1>Nombre Tienda</h1>
+      <nav>
+        <a href="#">Contacto</a>
+        <a href="#">Registrarme</a>
+        <a href="#">Ingresar</a>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <section class="formulario">
+        <h2>Añadí tu super!</h2>
+        <p>Agregá tu personaje favorito completando las opciones.</p>
+
+        <form>
+          <!-- COLUMNA IZQUIERDA -->
+          <div class="columna izquierda">
+            <label for="nombre">*Nombre</label>
+            <input type="text" id="nombre" name="nombre" required />
+
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" />
+
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" name="descripcion"></textarea>
+          </div>
+
+          <!-- COLUMNA DERECHA -->
+          <div class="columna derecha">
+            <label for="especie">*Especie</label>
+            <select id="especie" name="especie" required>
+              <option value="">Seleccionar...</option>
+              <option value="humano">Humano</option>
+              <option value="alien">Alien</option>
+              <option value="mutante">Mutante</option>
+            </select>
+
+            <label for="foto">Agregar foto</label>
+            <input type="file" id="foto" name="foto" />
+
+            <fieldset>
+              <legend>Poderes</legend>
+              <label><input type="checkbox" /> Volar</label>
+              <label><input type="checkbox" /> Superinteligencia</label>
+              <label><input type="checkbox" /> Vista de rayo láser</label>
+              <label><input type="checkbox" /> Billetera gorda</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Tipo de personaje</legend>
+              <label><input type="radio" name="tipo" /> Héroe / Heroína</label>
+              <label
+                ><input type="radio" name="tipo" /> Villano / Villana</label
+              >
+            </fieldset>
+          </div>
+
+          <!-- BOTÓN -->
+          <div class="boton">
+            <button type="submit">Añadir</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Todos los derechos reservados a TDW</p>
+    </footer>
+  </body>
+</html>
